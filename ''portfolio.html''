@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#eef4ff;
+color:#333;
+}
+
+/* Header */
+
+header{
+height:100vh;
+background:linear-gradient(-45deg,#1e3c72,#2a5298,#00c6ff,#4facfe);
+background-size:400% 400%;
+animation:bgMove 10s ease infinite;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:60px;
+animation:fadeDown 1s ease;
+}
+
+.hero h2{
+font-size:28px;
+margin-top:15px;
+font-weight:300;
+animation:fadeUp 1.5s ease;
+}
+
+.hero p{
+margin-top:20px;
+font-size:18px;
+width:80%;
+max-width:700px;
+margin-left:auto;
+margin-right:auto;
+animation:fadeUp 2s ease;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:15px 35px;
+background:white;
+color:#1565c0;
+text-decoration:none;
+font-weight:bold;
+border-radius:30px;
+transition:.4s;
+}
+
+.btn:hover{
+background:#1565c0;
+color:white;
+transform:scale(1.1);
+}
+
+/* Navigation */
+
+nav{
+position:sticky;
+top:0;
+background:#0d47a1;
+padding:15px;
+text-align:center;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-size:18px;
+transition:.3s;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+/* Container */
+
+.container{
+width:90%;
+margin:auto;
+padding:50px 0;
+}
+
+/* Sections */
+
+section{
+background:white;
+margin:40px 0;
+padding:40px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+animation:fadeUp 1s;
+}
+
+section h2{
+font-size:35px;
+margin-bottom:20px;
+color:#1565c0;
+text-align:center;
+}
+
+section p{
+font-size:18px;
+line-height:1.8;
+text-align:justify;
+}
+
+/* About Cards */
+
+.about-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.box{
+background:#e3f2fd;
+padding:25px;
+text-align:center;
+border-radius:15px;
+transition:.4s;
+}
+
+.box:hover{
+background:#1565c0;
+color:white;
+transform:translateY(-10px);
+}
+
+/* Animations */
+
+@keyframes bgMove{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+@keyframes fadeDown{
+
+from{
+opacity:0;
+transform:translateY(-50px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(50px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>SRIHARAN S</h1>
+
+<h2>3rd Year Information Technology Student</h2>
+
+<p>
+
+Welcome to my personal portfolio website.
+I am passionate about Web Development, Programming,
+Software Development and Learning Emerging Technologies.
+I enjoy building responsive websites and solving
+real-world problems through technology.
+
+</p>
+
+<a href="#about" class="btn">Explore Portfolio</a>
+
+</div>
+
+</header>
+
+<nav>
+
+<a href="#about">About</a>
+
+<a href="#skills">Skills</a>
+
+<a href="#projects">Projects</a>
+
+<a href="#education">Education</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+<div class="container">
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+
+Hello! I am a dedicated and enthusiastic Third Year
+Information Technology student with a strong foundation
+in programming and web development.
+
+I enjoy creating attractive websites,
+learning modern technologies,
+working on innovative projects,
+and improving my coding skills every day.
+
+My career goal is to become a Full Stack Developer
+and contribute to building scalable software
+solutions that make people's lives easier.
+
+</p>
+
+<div class="about-box">
+
+<div class="box">
+
+<h3>🎓 Education</h3>
+
+<p>B.Tech Information Technology</p>
+
+</div>
+
+<div class="box">
+
+<h3>💻 Interest</h3>
+
+<p>Web Development & Software Engineering</p>
+
+</div>
+
+<div class="box">
+
+<h3>🚀 Goal</h3>
+
+<p>Become a Full Stack Developer</p>
+
+</div>
+
+<div class="box">
+
+<h3>🌍 Location</h3>
+
+<p>Chennai, Tamil Nadu</p>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= SKILLS SECTION ================= -->
+
+<section id="skills">
+
+<h2>Technical Skills</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>HTML5</h3>
+<p>Building responsive and semantic web pages.</p>
+</div>
+
+<div class="card">
+<h3>CSS3</h3>
+<p>Designing modern layouts with animations.</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>Creating interactive web applications.</p>
+</div>
+
+<div class="card">
+<h3>Java</h3>
+<p>Object-Oriented Programming concepts.</p>
+</div>
+
+<div class="card">
+<h3>Python</h3>
+<p>Problem solving and automation.</p>
+</div>
+
+<div class="card">
+<h3>SQL</h3>
+<p>Database creation and management.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PROJECTS SECTION ================= -->
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Student Management System</h3>
+
+<p>
+
+Developed using Java and MySQL.
+It manages student details,
+attendance and marks efficiently.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Portfolio Website</h3>
+
+<p>
+
+Designed a responsive portfolio using
+HTML and CSS with modern UI
+and attractive animations.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Online Quiz Application</h3>
+
+<p>
+
+Built using HTML, CSS and JavaScript.
+Includes timer, score calculation
+and multiple-choice questions.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= EDUCATION ================= -->
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>B.Tech - Information Technology</h3>
+
+<p>
+
+ABC Engineering College
+
+<br><br>
+
+Third Year
+
+<br><br>
+
+CGPA : 8.5 / 10
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Higher Secondary</h3>
+
+<p>
+
+XYZ Higher Secondary School
+
+<br><br>
+
+Completed with good academic performance.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Certifications</h3>
+
+<p>
+
+✔ HTML & CSS
+
+<br>
+
+✔ Java Programming
+
+<br>
+
+✔ Python
+
+<br>
+
+✔ SQL Fundamentals
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section>
+
+<h2>Achievements</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Hackathon</h3>
+
+<p>
+
+Participated in College Hackathon
+and developed innovative web solutions.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Coding</h3>
+
+<p>
+
+Solved programming problems
+using Java, Python and C.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Workshops</h3>
+
+<p>
+
+Attended workshops on
+Artificial Intelligence,
+Cloud Computing and Web Technologies.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>📧 Email</h3>
+
+<p>sridharsriharan91@gmail.com</p>
+
+</div>
+
+<div class="card">
+
+<h3>📱 Phone</h3>
+
+<p>+91 9876543210</p>
+
+</div>
+
+<div class="card">
+
+<h3>📍 Address</h3>
+
+<p>
+
+Chennai
+
+<br>
+
+Tamil Nadu
+
+<br>
+
+India
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>💼 LinkedIn</h3>
+
+<p>linkedin.com/in/sriharan</p>
+
+</div>
+
+<div class="card">
+
+<h3>💻 GitHub</h3>
+
+<p>github.com/sriharan</p>
+
+</div>
+
+<div class="card">
+
+<h3>📨 Availability</h3>
+
+<p>
+
+Available for internships,
+projects and collaborations.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<style>
+
+/* ================= CARD DESIGN ================= */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:25px;
+}
+
+.card{
+background:linear-gradient(135deg,#ffffff,#dbeafe);
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+transition:0.5s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+background:linear-gradient(135deg,#1565c0,#42a5f5);
+color:white;
+box-shadow:0 15px 30px rgba(0,0,0,.3);
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+.card p{
+font-size:16px;
+line-height:1.6;
+}
+
+/* ================= SECTION ANIMATION ================= */
+
+section{
+animation:fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+background:#0d47a1;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+footer h3{
+margin-bottom:10px;
+font-size:25px;
+}
+
+footer p{
+font-size:16px;
+}
+
+/* ================= MOBILE VIEW ================= */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+.hero h2{
+font-size:22px;
+}
+
+.hero p{
+font-size:16px;
+width:95%;
+}
+
+nav a{
+display:block;
+margin:10px;
+}
+
+section{
+padding:20px;
+}
+
+}
+
+</style>
+
+<footer>
+
+<h3>Thank You for Visiting My Portfolio</h3>
+
+<p>
+Designed & Developed by Your Name
+</p>
+
+<p>
+© 2026 All Rights Reserved
+</p>
+
+</footer>
+
+</div>
+
+</body>
+</html>
